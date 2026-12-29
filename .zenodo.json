@@ -1,0 +1,25 @@
+{
+  "title": "Concordia: a browser-based tool for corpus exploration and concordance analysis",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Concordia is a self-contained, browser-based tool for the initial exploration of small and medium text corpora in Greek, French and English. It produces keyword-in-context (KWIC) concordances from pasted text or UTF-8 .txt files, with whole-word, phrase, partial and regular-expression search, optional accent-insensitive matching, and collocate counts in an adjustable word window (raw frequencies, without association scores), with optional exclusion of function words and numbers. Results can be exported to CSV. Tokenisation handles French and Greek elision and dotted abbreviations; polytonic Greek is supported. The interface is available in Greek, French and English. Texts are processed locally in the browser. A single HTML file with embedded fonts, with no installation and no external dependencies. In addition to the CC BY-NC-ND 4.0 licence, natural persons may use Concordia as an aid in paid translation, terminology, editing and related language work; the full terms are in ADDITIONAL-PERMISSION.md. The embedded fonts (Fira Sans, Fira Mono and a subset of Source Serif 4 renamed Concordia Title) are distributed under the SIL Open Font License 1.1, not under the licence of the tool. Developed by Eleni Tziafa, National and Kapodistrian University of Athens. Designed and implemented in collaboration with ChatGPT 5.5 (OpenAI), Claude Opus 4.8 and Claude Fable 5 (Anthropic); redesigned with Codex (OpenAI), corrections with Claude Opus 5.6 (Anthropic). Live version: https://elenitziafa.com/concordia",
+  "creators": [
+    {
+      "name": "Tziafa, Eleni",
+      "affiliation": "National and Kapodistrian University of Athens",
+      "orcid": "0000-0002-2268-0639"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "keywords": [
+    "concordancer",
+    "KWIC",
+    "concordance",
+    "collocates",
+    "corpus linguistics",
+    "translation studies",
+    "Greek",
+    "French",
+    "digital humanities"
+  ]
+}
